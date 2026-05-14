@@ -1,0 +1,8 @@
+{
+    "package": "learningame",
+    "name": "Learningame",
+    "mod": 0,
+    "min_point_version": 231000,
+    "max_point_version": -1,
+    "conflicts": []
+}
